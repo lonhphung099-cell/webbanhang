@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOCTURNE STUDIO - Thương hiệu thời trang Streetwear, Y2K & Cyber Aesthetic hàng đầu cho giới trẻ. Đa dạng mẫu áo thun oversize, hoodie boxy, quần parachute, varsity jacket.">
+  <meta name="keywords" content="thời trang giới trẻ, streetwear việt nam, áo thun oversize, hoodie boxy, quần parachute, y2k style, nocturne studio">
+  <meta property="og:title" content="NOCTURNE STUDIO | Gen Z Streetwear & Urban Fashion">
+  <meta property="og:description" content="Khám phá bộ sưu tập thời trang đường phố chuẩn gu giới trẻ với ưu đãi độc quyền.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=1200&q=80">
+  <title>NOCTURNE STUDIO | Đồ Án Website Thời Trang Giới Trẻ Gen Z</title>
+
+  <!-- Google Fonts & Stylesheets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- 1. TOP ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <div class="announcement-content">
+      <span class="announcement-badge">🔥 DROP MÙA HÈ 2026</span>
+      <span>Miễn phí vận chuyển toàn quốc cho đơn hàng từ <strong>500.000đ</strong> | Nhập mã <strong>GENZ10</strong> giảm ngay 10%</span>
+    </div>
+  </div>
+
+  <!-- 2. STICKY HEADER & NAVBAR -->
+  <header class="header">
+    <div class="container nav-wrapper">
+      <!-- Brand Logo -->
+      <a href="#home" class="logo">
+        <span class="logo-glow">NOCTURNE</span>
+        <span class="logo-tag">STUDIO</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Trang Chủ</a></li>
+          <li><a href="#categories" class="nav-link">Bộ Sưu Tập</a></li>
+          <li><a href="#products" class="nav-link">Sản Phẩm</a></li>
+          <li><a href="#mixmatch" class="nav-link">Phối Đồ (Mix & Match)</a></li>
+          <li><a href="#reviews" class="nav-link">Đánh Giá</a></li>
+          <li><a href="#community" class="nav-link">#OOTD</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button class="nav-btn theme-toggle-btn" title="Chuyển chế độ Sáng / Tối">
+          <span class="theme-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+        </button>
+
+        <!-- Order Lookup -->
+        <button class="nav-btn" onclick="openOrderLookupModal()" title="Tra cứu đơn hàng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+            <polyline points="10 9 9 9 8 9"></polyline>
+          </svg>
+        </button>
+
+        <!-- Wishlist Button -->
+        <button class="nav-btn" onclick="openWishlistModal()" title="Danh sách yêu thích">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count wishlist-badge-count" style="display: none;">0</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button class="nav-btn" onclick="openCartDrawer()" title="Giỏ hàng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge-count cart-badge-count" style="display: none;">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. HERO BANNER SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-glow-bg"></div>
+    <div class="hero-glow-bg-2"></div>
+    
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span>⚡ NEW COLLECTION DROP 2026</span>
+        </div>
+        <h1 class="hero-title">
+          <span>ĐỊNH HÌNH GU</span>
+          <span class="hero-title-highlight">STREETWEAR GEN Z</span>
+          <span>BẤT QUY TẮC</span>
+        </h1>
+        <p class="hero-desc">
+          Khám phá không gian thời trang đậm chất Y2K, Cyberpunk & Minimalism. Tự tin thể hiện cá tính riêng với chất liệu cao cấp chuẩn form quốc tế.
+        </p>
+        <div class="hero-btns">
+          <a href="#products" class="btn btn-primary">
+            <span>Khám Phá Ngay</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#mixmatch" class="btn btn-outline">
+            <span>Thử Phối Đồ Ảo</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>15K+</h3>
+            <p>Khách hàng Gen Z</p>
+          </div>
+          <div class="stat-item">
+            <h3>99.8%</h3>
+            <p>Đánh giá 5 sao</p>
+          </div>
+          <div class="stat-item">
+            <h3>2 Giờ</h3>
+            <p>Giao hỏa tốc nội thành</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Showcase -->
+      <div class="hero-visual">
+        <div class="hero-card-stack">
+          <img src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=900&q=80" alt="Streetwear Hero" class="hero-image-main">
+          <div class="hero-floating-badge">
+            <div class="floating-info">
+              <h4>Hoodie Nỉ Bông Boxy Fit</h4>
+              <p>Mẫu Drop Bán Chạy Nhất #1</p>
+            </div>
+            <button class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="addToCart('NOC-02')">
+              + Mua Ngay
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. TRUST BADGES / FEATURES -->
+  <section class="container">
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="feature-text">
+          <h4>Cam Kết Chính Hãng</h4>
+          <p>100% Cotton định lượng cao & Form chuẩn</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        </div>
+        <div class="feature-text">
+          <h4>Đổi Trả Trong 30 Ngày</h4>
+          <p>Hỗ trợ đổi size tận nơi miễn phí</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        </div>
+        <div class="feature-text">
+          <h4>Thanh Toán Linh Hoạt</h4>
+          <p>VietQR, MoMo và COD nhận hàng</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+        </div>
+        <div class="feature-text">
+          <h4>Hỗ Trợ 24/7</h4>
+          <p>Tư vấn phối đồ & chọn size chuẩn xác</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CATEGORIES SHOWCASE -->
+  <section id="categories" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">DANH MỤC NỔI BẬT</span>
+        <h2 class="section-title">KHÁM PHÁ THEO PHONG CÁCH</h2>
+        <p class="section-subtitle">Mỗi danh mục là một tuyên ngôn phong cách riêng biệt dành cho các tín đồ thời trang.</p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-card" onclick="currentFilter.category='tshirt'; renderProducts(); location.href='#products';">
+          <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=700&q=80" alt="Áo Thun">
+          <div class="category-overlay">
+            <h3>Áo Thun & Baby Tee</h3>
+            <p>Form Boxy & Graphic In Nổi →</p>
+          </div>
+        </div>
+        <div class="category-card" onclick="currentFilter.category='hoodie'; renderProducts(); location.href='#products';">
+          <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=700&q=80" alt="Hoodie & Sweater">
+          <div class="category-overlay">
+            <h3>Hoodie & Sweater</h3>
+            <p>Nỉ Bông 380GSM Cực Dày →</p>
+          </div>
+        </div>
+        <div class="category-card" onclick="currentFilter.category='pants'; renderProducts(); location.href='#products';">
+          <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=700&q=80" alt="Quần Parachute & Cargo">
+          <div class="category-overlay">
+            <h3>Quần Dài & Shorts</h3>
+            <p>Parachute & Wide-Leg Denim →</p>
+          </div>
+        </div>
+        <div class="category-card" onclick="currentFilter.category='jacket'; renderProducts(); location.href='#products';">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=80" alt="Áo Khoác Outerwear">
+          <div class="category-overlay">
+            <h3>Áo Khoác Varsity & Gió</h3>
+            <p>Techwear & Leather Bomber →</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PRODUCT CATALOG & FILTERS -->
+  <section id="products" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">DROP MỚI NHẤT</span>
+        <h2 class="section-title">BỘ SƯU TẬP NOCTURNE</h2>
+        <p class="section-subtitle">Chọn lọc những item được thiết kế và sản xuất độc quyền.</p>
+      </div>
+
+      <!-- Filter Controls Bar -->
+      <div class="filter-wrapper">
+        <div class="filter-top-row">
+          <!-- Live Search Input -->
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Tìm theo tên áo, quần, chất liệu, mã...">
+            <span class="search-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </span>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="category-tabs">
+            <button class="tab-btn active" data-category="all">Tất Cả</button>
+            <button class="tab-btn" data-category="tshirt">Áo Thun</button>
+            <button class="tab-btn" data-category="hoodie">Hoodie & Sweater</button>
+            <button class="tab-btn" data-category="pants">Quần Dài & Short</button>
+            <button class="tab-btn" data-category="jacket">Áo Khoác</button>
+            <button class="tab-btn" data-category="accessories">Phụ Kiện</button>
+          </div>
+        </div>
+
+        <!-- Filter Bottom Row (Sizes, Sort, Count) -->
+        <div class="filter-bottom-row">
+          <div class="filter-group">
+            <span class="filter-label">Chọn Size:</span>
+            <div class="size-pills">
+              <button class="size-pill" data-size="S">S</button>
+              <button class="size-pill" data-size="M">M</button>
+              <button class="size-pill" data-size="L">L</button>
+              <button class="size-pill" data-size="XL">XL</button>
+              <button class="size-pill" data-size="Oversize" style="width: auto; padding: 0 10px;">Oversize</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span id="productsFoundCount" style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;"></span>
+            <select class="sort-select" id="sortSelect">
+              <option value="featured">Nổi Bật Nhất</option>
+              <option value="newest">Mới Nhất</option>
+              <option value="price-asc">Giá: Thấp đến Cao</option>
+              <option value="price-desc">Giá: Cao đến Thấp</option>
+              <option value="rating">Đánh Giá Cao Nhất</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Products Grid Container -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Rendered dynamically by filter.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. MIX & MATCH SECTION (OUTFIT BUILDER) -->
+  <section id="mixmatch" class="section mixmatch-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">TÍNH NĂNG ĐỘC BẢN</span>
+        <h2 class="section-title">PHỐI ĐỒ TƯƠNG TÁC (MIX & MATCH)</h2>
+        <p class="section-subtitle">Tự do phối Áo + Quần + Phụ kiện để tạo nên set đồ ưng ý và nhận ngay ưu đãi giảm 15% cho combo.</p>
+      </div>
+
+      <div class="mixmatch-container">
+        <!-- Live Outfit Preview Column -->
+        <div class="outfit-display">
+          <div class="outfit-item-preview">
+            <span class="outfit-slot-label">Áo (Top)</span>
+            <img id="previewTopImg" src="" alt="Top Preview">
+          </div>
+          <div class="outfit-item-preview">
+            <span class="outfit-slot-label">Quần (Bottom)</span>
+            <img id="previewBottomImg" src="" alt="Bottom Preview">
+          </div>
+          <div class="outfit-item-preview" style="height: 120px;">
+            <span class="outfit-slot-label">Phụ Kiện (Accessory)</span>
+            <img id="previewAccImg" src="" alt="Accessory Preview">
+          </div>
+        </div>
+
+        <!-- Selection Controls Column -->
+        <div class="mixmatch-selector">
+          <!-- Tops Selector -->
+          <div class="selector-group">
+            <h4>1. Chọn Áo (Tops)</h4>
+            <div class="items-slider" id="mixTopsList"></div>
+          </div>
+
+          <!-- Bottoms Selector -->
+          <div class="selector-group">
+            <h4>2. Chọn Quần (Bottoms)</h4>
+            <div class="items-slider" id="mixBottomsList"></div>
+          </div>
+
+          <!-- Accessories Selector -->
+          <div class="selector-group">
+            <h4>3. Chọn Phụ Kiện (Accessories)</h4>
+            <div class="items-slider" id="mixAccessoriesList"></div>
+          </div>
+
+          <!-- Combo Price & Add Cart Bar -->
+          <div class="mixmatch-checkout-bar">
+            <div class="combo-price-wrap">
+              <span class="combo-label">Giá Combo (-15%):</span>
+              <div style="display: flex; align-items: baseline; gap: 8px;">
+                <span class="combo-price" id="mixMatchTotalPrice">0đ</span>
+                <span id="mixMatchOrigPrice" style="font-size: 0.95rem; color: var(--text-muted); text-decoration: line-through;">0đ</span>
+              </div>
+            </div>
+
+            <button class="btn btn-primary" onclick="addOutfitToCart()">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Thêm Trọn Set</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. REVIEWS & COMMUNITY FEED -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FEEDBACK KHÁCH HÀNG</span>
+        <h2 class="section-title">GIỚI TRẺ NÓI GÌ VỀ NOCTURNE?</h2>
+        <p class="section-subtitle">Hơn 15.000 khách hàng đã tin tưởng và đồng hành cùng phong cách của chúng tôi.</p>
+      </div>
+
+      <div class="reviews-grid" id="reviewsContainer">
+        <!-- Rendered by main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. #OOTD INSTAGRAM FEED -->
+  <section id="community" class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CỘNG ĐỒNG #NOCTURNE_OOTD</span>
+        <h2 class="section-title">CHECK-IN STREETWEAR</h2>
+        <p class="section-subtitle">Gắn thẻ <strong>@nocturne.studio</strong> trên Instagram / TikTok để xuất hiện trên trang chủ và nhận voucher 100k!</p>
+      </div>
+
+      <div class="community-grid" id="communityFeed">
+        <!-- Rendered by main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. NEWSLETTER BOX -->
+  <section class="container">
+    <div class="newsletter-card">
+      <h2 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 900; margin-bottom: 12px;">NHẬN VOUCHER 50.000Đ NGAY</h2>
+      <p style="color: var(--text-secondary); max-width: 500px; margin: 0 auto;">Đăng ký nhận thông tin về các đợt Drop giới hạn và nhận ngay mã quà tặng cho đơn đầu tiên.</p>
+      <form class="newsletter-form" onsubmit="submitNewsletter(event)">
+        <input type="email" id="newsletterEmail" placeholder="Nhập địa chỉ email của bạn..." required>
+        <button type="submit" class="btn btn-primary">Đăng Ký</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 11. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#home" class="logo" style="margin-bottom: 16px;">
+            <span class="logo-glow">NOCTURNE</span>
+            <span class="logo-tag">STUDIO</span>
+          </a>
+          <p>Thương hiệu thời trang đường phố chuẩn gu Gen Z. Nơi cá tính và chất riêng được tôn vinh qua từng đường may và thiết kế độc bản.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" title="Facebook">FB</a>
+            <a href="#" class="social-btn" title="Instagram">IG</a>
+            <a href="#" class="social-btn" title="TikTok">TT</a>
+            <a href="#" class="social-btn" title="YouTube">YT</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Về Chúng Tôi</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Câu chuyện thương hiệu</a></li>
+            <li><a href="#products">Lookbook 2026</a></li>
+            <li><a href="#mixmatch">Phối đồ tương tác</a></li>
+            <li><a href="#community">Cộng đồng #OOTD</a></li>
+            <li><a href="javascript:void(0)" onclick="openSizeGuide()">Bảng kích cỡ (Size Guide)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Chính Sách & Hỗ Trợ</h4>
+          <ul class="footer-links">
+            <li><a href="javascript:void(0)" onclick="openOrderLookupModal()">Tra cứu đơn hàng</a></li>
+            <li><a href="#">Chính sách đổi trả 30 ngày</a></li>
+            <li><a href="#">Chính sách bảo hành sản phẩm</a></li>
+            <li><a href="#">Phương thức thanh toán VietQR</a></li>
+            <li><a href="#">Liên hệ & Hợp tác đối tác</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hệ Thống Cửa Hàng</h4>
+          <p>📍 <strong>Store 1:</strong> 128 Nguyễn Trãi, Quận 1, TP. Hồ Chí Minh<br>
+             📍 <strong>Store 2:</strong> 45 Phố Huế, Hoàn Kiếm, Hà Nội<br>
+             📞 Hotline: 1900 8888 (9:00 - 22:00)<br>
+             ✉️ Email: contact@nocturne.vn</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 NOCTURNE STUDIO - Đồ Án Website Bán Quần Áo Thời Trang Giới Trẻ. All rights reserved.</p>
+        <p>Phát triển bởi nhóm sinh viên đam mê công nghệ & thời trang.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 12. MOBILE BOTTOM NAVIGATION BAR -->
+  <div class="mobile-bottom-nav">
+    <a href="#home" class="bottom-nav-item active">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <span>Trang Chủ</span>
+    </a>
+    <a href="#products" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <span>Sản Phẩm</span>
+    </a>
+    <a href="#mixmatch" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+      <span>Phối Đồ</span>
+    </a>
+    <a href="javascript:void(0)" class="bottom-nav-item" onclick="openWishlistModal()">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span>Yêu Thích</span>
+    </a>
+    <a href="javascript:void(0)" class="bottom-nav-item" onclick="openCartDrawer()">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span>Giỏ Hàng</span>
+    </a>
+  </div>
+
+  <!-- ==========================================================================
+       MODALS & DRAWERS
+       ========================================================================== -->
+
+  <!-- Backdrop -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeAllModals()"></div>
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeCartDrawer()"></div>
+
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h3>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span>Giỏ Hàng Của Bạn</span>
+      </h3>
+      <button class="drawer-close" onclick="closeCartDrawer()" title="Đóng giỏ hàng">✕</button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div class="freeship-progress-box">
+      <div class="freeship-text" id="freeshipText"></div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="freeshipFill"></div>
+      </div>
+    </div>
+
+    <!-- Items List -->
+    <div class="cart-items-body" id="cartItemsContainer"></div>
+
+    <!-- Footer & Checkout -->
+    <div class="drawer-footer">
+      <div class="voucher-box">
+        <input type="text" id="voucherInput" placeholder="Mã giảm giá (GENZ10, VIP20)...">
+        <button class="btn-voucher-apply" onclick="applyVoucher()">Áp Dụng</button>
+      </div>
+
+      <div id="voucherActiveTag" class="active-voucher-tag" style="display: none;"></div>
+
+      <div class="summary-row">
+        <span>Tạm tính:</span>
+        <strong id="cartSubtotal">0đ</strong>
+      </div>
+      <div class="summary-row">
+        <span>Giảm giá:</span>
+        <strong id="cartDiscount" style="color: var(--accent-pink);">0đ</strong>
+      </div>
+      <div class="summary-row">
+        <span>Phí vận chuyển:</span>
+        <strong id="cartShipping">0đ</strong>
+      </div>
+      <div class="summary-row total">
+        <span>Tổng thanh toán:</span>
+        <span id="cartTotal" style="color: var(--accent-cyan);">0đ</span>
+      </div>
+
+      <button class="btn btn-primary btn-checkout" onclick="openCheckoutModal()">Tiến Hành Đặt Hàng →</button>
+    </div>
+  </aside>
+
+  <!-- QUICK VIEW MODAL -->
+  <div class="modal-container" id="quickViewModal">
+    <button class="modal-close-btn" onclick="closeQuickView()">✕</button>
+    <div class="quickview-grid">
+      <!-- Gallery -->
+      <div class="qv-gallery">
+        <div class="qv-main-img-box">
+          <img id="qvMainImg" src="" alt="Quick View Main">
+        </div>
+        <div class="qv-thumbs-row" id="qvThumbs"></div>
+      </div>
+
+      <!-- Info -->
+      <div class="qv-info">
+        <div class="qv-category" id="qvCategory">Áo Thun</div>
+        <h2 class="qv-title" id="qvTitle">Tên sản phẩm</h2>
+        
+        <div class="qv-price-row">
+          <span class="qv-price" id="qvPrice">0đ</span>
+          <span class="qv-original-price" id="qvOriginalPrice"></span>
+        </div>
+
+        <p class="qv-desc" id="qvDescription">Mô tả sản phẩm...</p>
+
+        <!-- Color selector -->
+        <div class="qv-section-label">Màu Sắc:</div>
+        <div class="qv-color-swatches" id="qvColors"></div>
+
+        <!-- Size selector -->
+        <div class="qv-section-label">
+          <span>Kích Cỡ (Size):</span>
+          <span class="size-guide-link" onclick="openSizeGuide()">📏 Bảng Hướng Dẫn Chọn Size</span>
+        </div>
+        <div class="qv-sizes-row" id="qvSizes"></div>
+
+        <!-- Specs -->
+        <div class="qv-section-label">Thông Số & Chất Liệu:</div>
+        <div id="qvSpecs" style="margin-bottom: 24px;"></div>
+
+        <!-- Action -->
+        <div class="qv-actions-row">
+          <button class="btn btn-primary" style="flex: 1;" onclick="addQuickViewToCart()">
+            + Thêm Vào Giỏ Hàng
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIZE GUIDE MODAL -->
+  <div class="modal-container size-guide-modal" id="sizeGuideModal">
+    <button class="modal-close-btn" onclick="closeSizeGuide()">✕</button>
+    <h3 style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; margin-bottom: 6px;">BẢNG HƯỚNG DẪN CHỌN SIZE CHUẨN GEN Z</h3>
+    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 20px;">Dành riêng cho form dáng Streetwear & Oversize tại NOCTURNE STUDIO.</p>
+    
+    <h4 style="font-size: 0.95rem; color: var(--accent-cyan); margin-bottom: 8px;">1. Bảng Size Áo (T-Shirt, Hoodie, Outerwear):</h4>
+    <table class="size-table">
+      <thead>
+        <tr>
+          <th>Size</th>
+          <th>Chiều Cao</th>
+          <th>Cân Nặng</th>
+          <th>Dài Áo</th>
+          <th>Rộng Ngực</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>S</strong></td><td>1m50 - 1m62</td><td>45kg - 53kg</td><td>68cm</td><td>106cm</td></tr>
+        <tr><td><strong>M</strong></td><td>1m63 - 1m70</td><td>54kg - 63kg</td><td>71cm</td><td>112cm</td></tr>
+        <tr><td><strong>L</strong></td><td>1m71 - 1m78</td><td>64kg - 73kg</td><td>74cm</td><td>118cm</td></tr>
+        <tr><td><strong>XL</strong></td><td>1m79 - 1m86</td><td>74kg - 85kg</td><td>77cm</td><td>124cm</td></tr>
+        <tr><td><strong>Oversize</strong></td><td>Mọi dáng người</td><td>Free Fit Boxy</td><td>78cm</td><td>130cm</td></tr>
+      </tbody>
+    </table>
+
+    <h4 style="font-size: 0.95rem; color: var(--accent-cyan); margin: 20px 0 8px;">2. Bảng Size Quần (Parachute, Jean, Cargo):</h4>
+    <table class="size-table">
+      <thead>
+        <tr>
+          <th>Size</th>
+          <th>Vòng Eo</th>
+          <th>Dài Quần</th>
+          <th>Vòng Mông</th>
+          <th>Chiều Cao Phù Hợp</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>28 / S</strong></td><td>72cm</td><td>98cm</td><td>96cm</td><td>1m55 - 1m65</td></tr>
+        <tr><td><strong>30 / M</strong></td><td>76cm</td><td>101cm</td><td>102cm</td><td>1m65 - 1m72</td></tr>
+        <tr><td><strong>32 / L</strong></td><td>82cm</td><td>104cm</td><td>108cm</td><td>1m72 - 1m80</td></tr>
+        <tr><td><strong>34 / XL</strong></td><td>88cm</td><td>106cm</td><td>114cm</td><td>1m78 - 1m88</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal-container checkout-modal" id="checkoutModal">
+    <button class="modal-close-btn" onclick="closeCheckoutModal()">✕</button>
+    <div class="checkout-grid">
+      <!-- Checkout Form -->
+      <form class="checkout-form" onsubmit="submitCheckout(event)">
+        <h4>THÔNG TIN GIAO HÀNG</h4>
+        <div class="form-group">
+          <label>Họ và Tên người nhận *</label>
+          <input type="text" id="custName" class="form-control" placeholder="Nguyễn Văn A" required>
+        </div>
+        <div class="form-group">
+          <label>Số điện thoại *</label>
+          <input type="tel" id="custPhone" class="form-control" placeholder="0988 888 888" required>
+        </div>
+        <div class="form-group">
+          <label>Địa chỉ nhận hàng (Số nhà, Tên đường) *</label>
+          <input type="text" id="custAddress" class="form-control" placeholder="Số 123 Đường Nguyễn Trãi, Phường 2" required>
+        </div>
+        <div class="form-group">
+          <label>Tỉnh / Thành Phố</label>
+          <select id="custCity" class="form-control" style="background: var(--bg-tertiary);">
+            <option value="Hồ Chí Minh">TP. Hồ Chí Minh</option>
+            <option value="Hà Nội">Hà Nội</option>
+            <option value="Đà Nẵng">Đà Nẵng</option>
+            <option value="Hải Phòng">Hải Phòng</option>
+            <option value="Cần Thơ">Cần Thơ</option>
+            <option value="Bình Dương">Bình Dương</option>
+            <option value="Đồng Nai">Đồng Nai</option>
+            <option value="Tỉnh thành khác">Tỉnh thành khác</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Ghi chú đơn hàng (Tùy chọn)</label>
+          <input type="text" id="custNote" class="form-control" placeholder="Giao giờ hành chính, gọi trước khi đến...">
+        </div>
+
+        <h4 style="margin-top: 24px;">PHƯƠNG THỨC THANH TOÁN</h4>
+        <div class="payment-methods">
+          <label class="payment-option active">
+            <input type="radio" name="paymentMethod" value="vietqr" checked onchange="updatePaymentMethodUI('vietqr', calculateCartTotals().total)">
+            <span>⚡ Chuyển khoản VietQR (Tự động xác nhận qua mã QR)</span>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="paymentMethod" value="momo" onchange="updatePaymentMethodUI('momo', calculateCartTotals().total)">
+            <span>📱 Ví MoMo</span>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="paymentMethod" value="cod" onchange="updatePaymentMethodUI('cod', calculateCartTotals().total)">
+            <span>💵 Thanh toán khi nhận hàng (COD)</span>
+          </label>
+        </div>
+
+        <!-- VietQR Box -->
+        <div class="qr-payment-box active" id="vietqrBox">
+          <p style="font-weight: bold; color: #1e293b; margin-bottom: 6px;">QUÉT MÃ VIETQR ĐỂ THANH TOÁN TỰ ĐỘNG</p>
+          <img id="vietqrImage" src="" alt="VietQR Code">
+          <div class="qr-info-row">
+            <span>Ngân hàng:</span>
+            <span>MB BANK (Quân Đội)</span>
+          </div>
+          <div class="qr-info-row">
+            <span>Số tài khoản:</span>
+            <span>0988888888</span>
+          </div>
+          <div class="qr-info-row">
+            <span>Chủ tài khoản:</span>
+            <span>NOCTURNE STUDIO</span>
+          </div>
+          <div class="qr-info-row">
+            <span>Số tiền:</span>
+            <span id="vietqrAmount" style="color: #e11d48;"></span>
+          </div>
+          <div class="qr-info-row">
+            <span>Nội dung chuyển khoản:</span>
+            <span id="vietqrOrderCode" style="color: #2563eb; font-weight: 800;"></span>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 24px;">Xác Nhận Đặt Hàng Ngay</button>
+      </form>
+
+      <!-- Order Summary Column -->
+      <div class="checkout-summary-box">
+        <h4>ĐƠN HÀNG CỦA BẠN</h4>
+        <div id="checkoutSummaryList" style="max-height: 240px; overflow-y: auto; margin-bottom: 16px;"></div>
+        <div style="border-top: 1px solid var(--border-subtle); padding-top: 14px;">
+          <div style="display: flex; justify-content: space-between; font-size: 1.1rem; font-weight: 800;">
+            <span>Tổng cộng:</span>
+            <span id="checkoutFinalTotal" style="color: var(--accent-cyan);">0đ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ORDER SUCCESS MODAL -->
+  <div class="modal-container" id="orderSuccessModal" style="max-width: 500px;">
+    <button class="modal-close-btn" onclick="closeOrderSuccessModal()">✕</button>
+    <div class="order-success-card">
+      <div class="order-success-icon">✓</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 800;">ĐẶT HÀNG THÀNH CÔNG!</h3>
+      <p style="color: var(--text-secondary); margin-top: 8px;">Cảm ơn bạn đã tin chọn NOCTURNE STUDIO. Đơn hàng của bạn đang được chuẩn bị và đóng gói cẩn thận.</p>
+      <div class="order-code-badge" id="successOrderCode">NOC-123456</div>
+      <p style="font-size: 0.9rem; margin-bottom: 20px;">Tổng thanh toán: <strong id="successOrderTotal" style="color: var(--accent-cyan);"></strong></p>
+      <button class="btn btn-primary" onclick="closeOrderSuccessModal()">Tiếp Tục Mua Sắm</button>
+    </div>
+  </div>
+
+  <!-- WISHLIST MODAL -->
+  <div class="modal-container" id="wishlistModal" style="max-width: 600px; padding: 30px;">
+    <button class="modal-close-btn" onclick="closeWishlistModal()">✕</button>
+    <h3 style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; margin-bottom: 20px;">DANH SÁCH SẢN PHẨM YÊU THÍCH</h3>
+    <div id="wishlistItemsContainer" style="max-height: 400px; overflow-y: auto;"></div>
+  </div>
+
+  <!-- ORDER LOOKUP MODAL -->
+  <div class="modal-container" id="orderLookupModal" style="max-width: 600px; padding: 30px;">
+    <button class="modal-close-btn" onclick="closeOrderLookupModal()">✕</button>
+    <h3 style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; margin-bottom: 20px;">LỊCH SỬ & TRA CỨU ĐƠN HÀNG</h3>
+    <div id="orderHistoryList" style="max-height: 400px; overflow-y: auto;"></div>
+  </div>
+
+  <!-- TOAST ALERTS CONTAINER -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- JS Modules -->
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/mixmatch.js"></script>
+  <script src="js/main.js"></script>
+
+  <script>
+    function closeAllModals() {
+      document.querySelectorAll(".modal-container").forEach(m => m.classList.remove("active"));
+      document.getElementById("modalBackdrop").classList.remove("active");
+    }
+  </script>
+</body>
+</html>
